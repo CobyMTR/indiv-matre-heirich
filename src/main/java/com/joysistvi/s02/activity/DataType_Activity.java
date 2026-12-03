@@ -1,6 +1,6 @@
 package com.joysistvi.s02.activity;
 
-public class DataType {
+public class DataType_Activity {
 
     static void main(String[] args) {
         boolean isActive = true;
