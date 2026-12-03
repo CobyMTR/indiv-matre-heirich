@@ -15,7 +15,7 @@ public class TemporaryOperator {
 
         int x = 10;
 
-        // Identify 
+        // Identify
         String result = (x > 0) ? "Positive" : "Negative";
 
         System.out.println(result + " Number");
