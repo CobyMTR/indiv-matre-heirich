@@ -1,4 +1,4 @@
-package com.joysistvi.s01.activty; // package
+package com.joysistvi.s01.activity; // package
 
 public class SampleCode { // Class
 
