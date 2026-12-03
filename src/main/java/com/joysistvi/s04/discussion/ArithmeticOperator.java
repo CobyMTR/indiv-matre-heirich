@@ -1,4 +1,27 @@
-package com.joysistvi.s04.discussion;
+package com.joysistvi.s04.activity;
 
-public class ArithmeticOperator {
+public class ExpenseCalculator_Activity {
+
+    public static void main(String[] args) {
+        double income = 50000;
+        double foodAllowance = 15000;
+        double transportation = 2500;
+        double rent = 4500;
+        double utilityBill = 3500;
+
+        double total = foodAllowance + transportation + rent + utilityBill;
+
+        System.out.println("=========================================");
+        System.out.println("      MONTHLY EXPENSE BREAKDOWN          ");
+        System.out.println("=========================================");
+        System.out.printf("Total Income      :%.2f%%\n", income);
+        System.out.printf("Food Allowance    :%.1f%%\n", (foodAllowance / income) * 100 );
+        System.out.printf("Transportation    :%.1f%%\n", (transportation / income) * 100);
+        System.out.printf("Rent              :%.1f%%\n", (rent / income) * 100);
+        System.out.printf("Utility Bill      :%.1f%%\n", (utilityBill / income) * 100);
+        System.out.println("-----------------------------------------");
+        System.out.printf("Remaining Balance :%.2f%%\n", (income - total));
+        System.out.println("=========================================");
+
+    }
 }
