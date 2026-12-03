@@ -9,6 +9,23 @@ public class LogicalOperator {
         int num = 50;
         int num2 = 100;
 
-        System.out.println(x < y && num > num2);
+        // OR
+        System.out.println(x < y && num > num2 || x == num2 && num != y); // compound
+
+         /* && AND
+
+            1st   2nd   3rd
+             T     T     T
+             T     F     F
+             F     T     F
+         */
+
+        /* || OR
+            1st     2nd     Result
+            T       T       T
+            T       F       T
+            F       T       T
+            F       F       F
+         */
     }
 }

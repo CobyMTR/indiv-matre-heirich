@@ -2,7 +2,7 @@ package com.joysistvi.s02.activity;
 
 public class DataType_Activity {
 
-    static void main(String[] args) {
+   static void main(String[] args) {
         boolean isActive = true;
         char middleInitial = 'I';
         byte num = 100;
@@ -14,11 +14,10 @@ public class DataType_Activity {
         String firstName = "Heirich";
         String lastName = "Matre";
 
-        // Expected Output: Matre, Heirich, I
-        System.out.println(lastName + ", " + firstName + " " + middleInitial + '.');
+         // Expected Output: Matre, Heirich, I
+       System.out.println(lastName + ", " + firstName + " " + middleInitial + '.');
 
-
-        // concatenation(+) -> is the process of joining two or more strings together
+        }
     }
 
-}
+
