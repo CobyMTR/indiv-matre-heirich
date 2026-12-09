@@ -12,12 +12,15 @@ public class MultiplicationTableScanner_Activity {
         int number = scanner.nextInt();
 
         // Label the selected table
+        System.out.println("==================================");
         System.out.println("Multiplication Table of " + number);
+        System.out.println("==================================");
 
         // Loop multiplier from 1 through 10 and print <number> x <multiplier> = <product>
         for (int multiplier = 1; multiplier <= 10; multiplier++) {
             int product = number * multiplier;
             System.out.println(number + " x " + multiplier + " = " + product);
+            System.out.println("==================================");
         }
 
         scanner.close();

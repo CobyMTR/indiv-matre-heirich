@@ -2,7 +2,7 @@ package com.joysistvi.s06.activity;
 
 import java.util.Scanner;
 
-public class loadRegistrationSimulator_Activity {
+public class LoadRegistrationSimulator_Activity {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
