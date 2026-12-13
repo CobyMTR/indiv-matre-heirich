@@ -19,7 +19,7 @@ public class Marker extends Pen {
 
     @Override
     public void write() {
-        System.out.println("Writing boldly with a marker.\n");
+        System.out.println("Writing boldly with a marker.");
     }
 
     @Override

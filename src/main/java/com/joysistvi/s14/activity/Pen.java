@@ -2,9 +2,9 @@ package com.joysistvi.s14.activity;
 
 public class Pen {
 
-    private String brand = "Panda";
-    private String color = "Black";
-    private double weightInGrams = 20;
+    private String brand;
+    private String color;
+    private double weightInGrams;
 
     public Pen(String brand, String color, double weightInGrams) {
         this.brand = brand;
@@ -16,12 +16,24 @@ public class Pen {
         return brand;
     }
 
+    public void setBrand(String brand) {
+        this.brand = brand;
+    }
+
     public String getColor() {
         return color;
     }
 
+    public void setColor(String color) {
+        this.color = color;
+    }
+
     public double getWeightInGrams() {
         return weightInGrams;
+    }
+
+    public void setWeightInGrams(double weightInGrams) {
+        this.weightInGrams = weightInGrams;
     }
 
     public void write() {
@@ -30,9 +42,8 @@ public class Pen {
 
     @Override
     public String toString() {
-        return "Type: Pen\n" +
-                "Brand: " + brand + "\n" +
+        return "Brand: " + brand + "\n" +
                 "Color: " + color + "\n" +
-                "Weight In Grams: " + weightInGrams + "\n";
+                "Weight in Grams: " + weightInGrams;
     }
 }

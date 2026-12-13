@@ -3,22 +3,20 @@ package com.joysistvi.s14.activity;
 public class Main {
 
     public static void main(String[] args) {
-        Pen pen = new Pen("Panda", "Black", 20);
-        Ballpen ballpen = new Ballpen("HBW", "Blue", 10, 20);
-        Marker marker = new Marker("Pentel", "Black", 12, true);
-        Pencil pencil = new Pencil("Mongol", "Orange", 7, "2B");
+        Ballpen ballpen = new Ballpen("Pilot", "Black", 20.0, 1.0);
+        Marker marker = new Marker("Pentel", "Red", 35.0, true);
+        Pencil pencil = new Pencil("Mongol", "Yellow", 10.0, "2B");
 
-        System.out.println("=====================");
-        System.out.println("       MY PEN:       ");
-        System.out.println("=====================");
-        System.out.println(pen);
-        System.out.println("=====================");
+        System.out.println("=== Ballpen ===");
         System.out.println(ballpen);
-        System.out.println("=====================");
-        System.out.println(marker);
-        System.out.println("=====================");
-        System.out.println(pencil);
-        System.out.println("=====================");
-    }
+        ballpen.write();
 
+        System.out.println("\n=== Marker ===");
+        System.out.println(marker);
+        marker.write();
+
+        System.out.println("\n=== Pencil ===");
+        System.out.println(pencil);
+        pencil.write();
+    }
 }
