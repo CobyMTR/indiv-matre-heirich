@@ -1,7 +1,5 @@
 package com.joysistvi.s10.activity;
 
-import java.util.Arrays;
-
 public class StringMethods_Activity {
 
     public static void main(String[] args) {
@@ -53,7 +51,7 @@ public class StringMethods_Activity {
          * and swaps it with "activity" in a new string—leaving the original brokenPath unchanged.
          */
         String brokenPath = "com/joysistvi/s10/activty";
-        String fixedPath = brokenPath.replace("activty", "activity");
+        String fixedPath = brokenPath.replace("activty", "com/joysistvi/s16/discussion/activity");
         System.out.println("replace(): " + fixedPath);
 
 

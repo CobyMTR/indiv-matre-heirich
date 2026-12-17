@@ -11,12 +11,12 @@ public class UserAccount {
 
     public UserAccount(String firstName, String middleName, String lastName,
                        String address, String email, String password) {
-        this.setFirstName(firstName);
-        this.setMiddleName(middleName);
-        this.setLastName(lastName);
-        this.setAddress(address);
-        this.setEmail(email);
-        this.setPassword(password);
+        this.firstName = firstName;
+        this.middleName = middleName;
+        this.lastName = lastName;
+        this.address = address;
+        setEmail(email);
+        setPassword(password);
     }
 
     public String getFirstName() {
@@ -79,9 +79,10 @@ public class UserAccount {
 
     @Override
     public String toString() {
-        return "\n=== Account Details ===\n"
-                + "Full Name: " + firstName + " " + middleName + " " + lastName + "\n"
-                + "Email: " + email + "\n"
-                + "Address: " + address;
+        String fullName = firstName + " " + middleName + " " + lastName;
+        return "=== Account Details ===\n" +
+                "Full Name: " + fullName + "\n" +
+                "Email: " + email + "\n" +
+                "Address: " + address;
     }
 }

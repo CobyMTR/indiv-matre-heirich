@@ -11,22 +11,24 @@ public class Main {
         System.out.println("Please enter the details below:\n");
 
         System.out.print("Enter first name: ");
-        String firstName = scanner.nextLine().trim();
+        String firstName = scanner.nextLine();
 
         System.out.print("Enter middle name: ");
-        String middleName = scanner.nextLine().trim();
+        String middleName = scanner.nextLine();
 
         System.out.print("Enter last name: ");
-        String lastName = scanner.nextLine().trim();
+        String lastName = scanner.nextLine();
 
         System.out.print("Enter address: ");
-        String address = scanner.nextLine().trim();
+        String address = scanner.nextLine();
 
         System.out.print("Enter email: ");
-        String email = scanner.nextLine().trim();
+        String email = scanner.nextLine();
 
         System.out.print("Enter password: ");
         String password = scanner.nextLine();
+
+        System.out.println();
 
         UserAccount account = new UserAccount(
                 firstName, middleName, lastName, address, email, password
