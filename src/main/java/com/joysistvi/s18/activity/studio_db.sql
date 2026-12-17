@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Dec 17, 2026 at 01:47 AM
+-- Generation Time: Dec 17, 2026 at 02:21 AM
 -- Server version: 10.11.19-MariaDB
 -- PHP Version: 8.5.13
 
@@ -20,8 +20,6 @@ SET time_zone = "+00:00";
 --
 -- Database: `recording_studio_db`
 --
-CREATE DATABASE IF NOT EXISTS `recording_studio_db` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
-USE `recording_studio_db`;
 
 -- --------------------------------------------------------
 
@@ -32,7 +30,7 @@ USE `recording_studio_db`;
 CREATE TABLE `albums` (
   `id` int(11) NOT NULL,
   `artist_id` int(11) NOT NULL,
-  `name` varchar(50) NOT NULL,
+  `name` varchar(100) NOT NULL,
   `uear` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
@@ -44,7 +42,7 @@ CREATE TABLE `albums` (
 
 CREATE TABLE `artists` (
   `id` int(11) NOT NULL,
-  `name` varchar(50) NOT NULL
+  `name` varchar(100) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
@@ -54,10 +52,10 @@ CREATE TABLE `artists` (
 --
 
 CREATE TABLE `playlists` (
+  `name` varchar(100) NOT NULL,
+  `date_created` timestamp NOT NULL,
   `id` int(11) NOT NULL,
-  `name` varchar(50) NOT NULL,
-  `user_id` int(11) NOT NULL,
-  `date_created` timestamp NOT NULL
+  `user_id` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
@@ -67,9 +65,9 @@ CREATE TABLE `playlists` (
 --
 
 CREATE TABLE `songs` (
-  `title` varchar(50) NOT NULL,
+  `title` varchar(150) NOT NULL,
   `album_id` int(11) NOT NULL,
-  `length` varchar(50) NOT NULL,
+  `length` varchar(10) NOT NULL,
   `id` int(11) NOT NULL,
   `genre` varchar(50) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
@@ -83,9 +81,9 @@ CREATE TABLE `songs` (
 CREATE TABLE `users` (
   `id` int(11) NOT NULL,
   `username` varchar(50) NOT NULL,
-  `email` varchar(50) NOT NULL,
-  `password` varchar(50) NOT NULL,
-  `role` varchar(50) NOT NULL,
+  `email` varchar(100) NOT NULL,
+  `password` varchar(255) NOT NULL,
+  `role` varchar(10) NOT NULL DEFAULT 'USER',
   `created_at` timestamp NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
