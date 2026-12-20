@@ -1,7 +1,5 @@
 package com.joysistvi.s16.activity;
 
-import java.sql.Ref;
-
 public class Ballpen extends Pen implements Refillable, Clickable {
     private double pointSize;
 
@@ -33,7 +31,7 @@ public class Ballpen extends Pen implements Refillable, Clickable {
 
     @Override
     public void click() {
-        System.out.println(CLICK_SOUND + "Clicking the ballpen to extend the tip.");
+        System.out.println(CLICK_SOUND + " The ballpen tip comes out.");
     }
 
     @Override

@@ -1,7 +1,5 @@
 package com.joysistvi.s16.activity;
 
-import java.sql.Ref;
-
 public class Pencil extends Pen implements Refillable {
     private String hardness;
 

@@ -39,9 +39,6 @@ public abstract class Pen {
     }
 
     public abstract void write();
-    {
-        System.out.println("Writing with a pen.");
-    }
 
     public void write(String text) {
         System.out.println("Writing \"" + text + "\" with a pen.");
@@ -49,10 +46,6 @@ public abstract class Pen {
 
     public void write(String text, String inkColor) {
         System.out.println("Writing \"" + text + "\" in " + inkColor + " ink with a pen.");
-    }
-
-    public void refill() {
-        System.out.println("Refilling the pen.");
     }
 
     public void store() {

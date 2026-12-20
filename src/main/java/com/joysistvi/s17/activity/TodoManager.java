@@ -20,23 +20,24 @@ public class TodoManager {
                     addTask();
                     break;
                 case 2:
-                    addTask();
+                    viewTasks();
                     break;
                 case 3:
-                    addTask();
+                    updateTask();
                     break;
                 case 4:
-                    addTask();
+                    removeTask();
                     break;
                 case 5:
-                    addTask();
+                    clearTasks();
                     break;
                 case 0:
                     System.out.println("Exiting TodoManager. Goodbye!");
+                    running = false;
+                    break;
                 default:
                     System.out.println("Invalid choice. Please try again.");
                     break;
-
             }
         }
 
@@ -126,7 +127,3 @@ public class TodoManager {
         System.out.println("All tasks cleared.");
     }
 }
-
-
-
-
